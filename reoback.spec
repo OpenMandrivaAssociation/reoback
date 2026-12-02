@@ -4,7 +4,7 @@
 Summary:	A simple backup solution
 Name:		reoback
 Version:	1.0.3
-Release:	10
+Release:	11
 License:	GPL
 URL:		https://reoback.sourceforge.net/
 Group:		Archiving/Backup
